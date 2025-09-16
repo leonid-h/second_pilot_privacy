@@ -12,4 +12,4 @@ SecondPilot is an AI-powered job application tracker and reminder system that he
 
 ## Contact
 
-For questions about this privacy policy, please contact: privacy@secondpilot.app
+For questions about this privacy policy, please contact: leonidgershenzon@gmail.com
